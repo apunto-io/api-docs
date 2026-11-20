@@ -105,6 +105,8 @@ Campo | Tipo | Descripción
 `services[].supplier` | object | Proveedor del servicio: `alias` y `name`, o `null`
 `services[].eta_date`, `services[].etd_date` | datetime | Llegada y salida estimadas
 `services[].bl`, `services[].booking` | string | BL y booking
+`services[].mbl`, `services[].hbl` | string | <span class="new">nuevo</span> Master BL y House BL. En marítimo el número se captura aquí y `bl` suele venir vacío
+`services[].mawb`, `services[].hawb` | string | <span class="new">nuevo</span> Master AWB y House AWB
 `services[].economic_month` | date | Mes económico del servicio
 `services[].cost_centers` | array&lt;object&gt; | Líneas de centro de costos del servicio, de la más reciente a la más antigua. Mismo formato que el [detalle de una línea](#el-objeto-linea-de-centro-de-costos), sin `service`
 
@@ -198,6 +200,10 @@ Campo | Tipo | Descripción
       "etd_date": "2026-11-06T00:00:00.000-06:00",
       "bl": "MAEU123456789",
       "booking": "BKG-55120",
+      "mbl": "MAEU123456789",
+      "hbl": "NAVPAC-HB-20261106",
+      "mawb": null,
+      "hawb": null,
       "economic_month": "2026-11-01",
       "cost_centers": [
         {
@@ -447,6 +453,10 @@ curl https://control.apunto.io/api/v1/operations/1042 \
         "etd_date": "2026-11-06T00:00:00.000-06:00",
         "bl": "MAEU123456789",
         "booking": "BKG-55120",
+        "mbl": "MAEU123456789",
+        "hbl": "NAVPAC-HB-20261106",
+        "mawb": null,
+        "hawb": null,
         "economic_month": "2026-11-01",
         "cost_centers": [
           {
