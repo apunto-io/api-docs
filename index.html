@@ -9442,6 +9442,16 @@ curl <span class="s2">"https://control.apunto.io/api/v1/operations?deleted_since
 <td>BL y booking</td>
 </tr>
 <tr>
+<td><code>services[].mbl</code>, <code>services[].hbl</code></td>
+<td>string</td>
+<td><span class="new">nuevo</span> Master BL y House BL. En marítimo el número se captura aquí y <code>bl</code> suele venir vacío</td>
+</tr>
+<tr>
+<td><code>services[].mawb</code>, <code>services[].hawb</code></td>
+<td>string</td>
+<td><span class="new">nuevo</span> Master AWB y House AWB</td>
+</tr>
+<tr>
 <td><code>services[].economic_month</code></td>
 <td>date</td>
 <td>Mes económico del servicio</td>
@@ -9543,6 +9553,10 @@ curl <span class="s2">"https://control.apunto.io/api/v1/operations?deleted_since
       </span><span class="nl">"etd_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-06T00:00:00.000-06:00"</span><span class="p">,</span><span class="w">
       </span><span class="nl">"bl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"MAEU123456789"</span><span class="p">,</span><span class="w">
       </span><span class="nl">"booking"</span><span class="p">:</span><span class="w"> </span><span class="s2">"BKG-55120"</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"mbl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"MAEU123456789"</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"hbl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NAVPAC-HB-20261106"</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"mawb"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"hawb"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w">
       </span><span class="nl">"economic_month"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-01"</span><span class="p">,</span><span class="w">
       </span><span class="nl">"cost_centers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
         </span><span class="p">{</span><span class="w">
@@ -9820,6 +9834,10 @@ curl <span class="s2">"https://control.apunto.io/api/v1/operations?deleted_since
         </span><span class="nl">"etd_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-06T00:00:00.000-06:00"</span><span class="p">,</span><span class="w">
         </span><span class="nl">"bl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"MAEU123456789"</span><span class="p">,</span><span class="w">
         </span><span class="nl">"booking"</span><span class="p">:</span><span class="w"> </span><span class="s2">"BKG-55120"</span><span class="p">,</span><span class="w">
+        </span><span class="nl">"mbl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"MAEU123456789"</span><span class="p">,</span><span class="w">
+        </span><span class="nl">"hbl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NAVPAC-HB-20261106"</span><span class="p">,</span><span class="w">
+        </span><span class="nl">"mawb"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w">
+        </span><span class="nl">"hawb"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w">
         </span><span class="nl">"economic_month"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-01"</span><span class="p">,</span><span class="w">
         </span><span class="nl">"cost_centers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
           </span><span class="p">{</span><span class="w">
